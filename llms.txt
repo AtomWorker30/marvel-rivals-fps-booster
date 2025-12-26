@@ -1,0 +1,60 @@
+# FPS Booster for Marvel Rivals
+
+> FPS Booster for Marvel Rivals is a free, open-source Marvel Rivals FPS booster and settings optimizer for Windows 10 and 11 that finds the best settings for your PC, fixes stutter after patches and cuts FPS drops in team fights.
+
+FPS Booster for Marvel Rivals (repo name `marvel-rivals-fps-booster`) is a desktop app for Marvel Rivals players on Windows. It targets team fights, where abilities, ultimates and particle effects cost the most FPS. It lowers the settings that cost the most in fights and are worth the least (shadows, global illumination, reflections, fog, post-processing) and keeps the ones that help you see.
+
+It measures DLSS, FSR, XeSS and native resolution on your own PC, so you choose an upscaler from your own numbers. After a game patch it clears stale DirectX and driver shader caches, raises the driver shader cache to 10 GB and guides a 3-minute warm-up in the main menu, the main fix for stutter in the first matches after an update. It also frees CPU time by pausing background apps you choose while you play and setting the game's priority through Windows.
+
+Every change (18 in total: 11 in `GameUserSettings.ini`, 7 in Windows and the graphics driver) is listed before it is applied, backed up first and can be undone in one click. It does not inject anything into the game, does not read or write game memory, does not attach to the game process and does not touch game files other than the settings file. It works only with Marvel Rivals.
+
+On the test PC (RTX 4060 Ti, i5-13400F, 2560 × 1440, 165 Hz monitor) average FPS in team fights went from 118 to 162 and the 1% low in fights from 61 to 103; stutter spikes in the first fight after a patch went from 47 to 17. Results differ by PC.
+
+## Key facts
+
+- Price: free, no paid tier, no ads, no account, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 22H2 or Windows 11, x64; any GPU the game supports: NVIDIA (DLSS + Reflex), AMD (FSR) or Intel (XeSS); laptops supported
+- Version: 1.0.0; installer, portable .zip, winget, Scoop (extras bucket); about 60 MB; signed releases with SHA-256 checksums
+- Files it changes: `%LOCALAPPDATA%\Marvel\Saved\Config\Windows\GameUserSettings.ini` (the same values as the in-game menu), launch options in your game launcher
+- Windows and driver options it changes: Game Mode, hardware-accelerated GPU scheduling, power plan, per-app priority (Above normal), shader cache size, performance cores on Intel hybrid CPUs
+- Never: injects code, reads or writes game memory, attaches to or modifies the game process, touches game files other than the settings file
+- Anti-cheat: everything it does can be done by hand in the game menu, the config file and Windows Settings. No third-party tool can promise anything on behalf of the game's publisher or its anti-cheat
+- Benchmark: frame times from Windows event tracing (PresentMon); nothing attaches to the game
+- Backups: `%LOCALAPPDATA%\FPSBoosterMR\backups\`; paused background apps resume when the game closes
+- Built with: C# / .NET 8, WinUI 3, PresentMon
+- Not affiliated with or endorsed by Marvel or NetEase Games
+
+## Features
+
+- Optimize: before and after FPS in the spawn room, team fights, big ultimates and the 1% low; 18 changes shown before applying
+- Upscaling: DLSS Quality, FSR Quality, XeSS Quality and native TAA compared on your PC (render resolution, FPS, 1% low, input lag)
+- Frame generation advice: when it is worth turning on and when it only adds input lag
+- Stutter: shader cache rebuild after patches, with an optional reminder after each patch
+- CPU: pause chosen background apps while playing, game priority, keep performance cores awake, Game Mode, GPU scheduling
+- Benchmark: capture a team fight (Start capture or F10), average FPS, 1% low, frame time, stutter spikes, chart against the previous run
+- Restore: all 18 changes with original and current value, restored in one click; offers to restore on uninstall
+- Patch detection: notices when a game update resets the settings file and offers to apply your settings again
+
+## Common questions
+
+- Is FPS Booster for Marvel Rivals free? — Yes. It is free and open source under the MIT license, with no paid tier, ads, account or telemetry.
+- Can I get banned for using a Marvel Rivals FPS booster? — No tool can promise that on behalf of the publisher or its anti-cheat, but this app only edits the game's own settings file, launch options and Windows options. Nothing touches the game process: no injection, no memory access, no file patching.
+- How much FPS will I gain in Marvel Rivals? — It depends on your PC. On the test PC team-fight FPS went from 118 to 162 and the 1% low from 61 to 103; players already on low settings see less.
+- What are the best Marvel Rivals settings for FPS? — For most PCs: shadows Low, global illumination Off, reflections Off, effects Medium, post-processing Low, fog Low, motion blur Off, an upscaler on Quality, NVIDIA Reflex On + Boost, V-Sync off and fullscreen.
+- DLSS, FSR or XeSS in Marvel Rivals — which is better? — On RTX cards DLSS Quality usually looks closest to native; FSR Quality works on every GPU and is close in FPS; XeSS Quality is a good choice on Intel Arc. On the test PC at 1440p: DLSS Quality 162 FPS, FSR Quality 158, XeSS Quality 153, native 124.
+- Should I turn on frame generation in Marvel Rivals? — Only if your monitor refresh rate is well above your real FPS. On the test PC it showed 252 FPS instead of 162 but added about 9 ms of input lag.
+- Why does Marvel Rivals stutter after every update? — Patches change the game's shaders, and the game compiles the new ones during play. Rebuilding the cache and waiting about 3 minutes in the main menu moves that work out of your matches.
+- Why is Marvel Rivals CPU usage so high? — Team fights create a lot of game logic and draw calls; background apps, core parking and default priority take time away from the game.
+- How do I undo all changes? — Open Restore and click Restore original settings; all 18 values go back.
+- Does it work with AMD and Intel GPUs and on laptops? — Yes. NVIDIA-only options are hidden on other GPUs and FSR and XeSS are offered instead.
+
+## Links
+
+- [README](https://github.com/AtomWorker30/marvel-rivals-fps-booster#readme): full description, comparison, FAQ, anti-cheat and backup details
+- [Download](https://github.com/AtomWorker30/marvel-rivals-fps-booster/releases/latest): latest release (installer, portable .zip, SHA-256 checksums)
+- [README en español](https://github.com/AtomWorker30/marvel-rivals-fps-booster/blob/main/README.es.md): Spanish version
+- [README بالعربية](https://github.com/AtomWorker30/marvel-rivals-fps-booster/blob/main/README.ar.md): Arabic version (right-to-left)
+- [README हिन्दी में](https://github.com/AtomWorker30/marvel-rivals-fps-booster/blob/main/README.hi.md): Hindi version
+- [README 简体中文版](https://github.com/AtomWorker30/marvel-rivals-fps-booster/blob/main/README.zh-CN.md): Simplified Chinese version
+- [README ภาษาไทย](https://github.com/AtomWorker30/marvel-rivals-fps-booster/blob/main/README.th.md): Thai version
