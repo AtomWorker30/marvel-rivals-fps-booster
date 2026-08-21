@@ -1,0 +1,53 @@
+name: Bug report
+description: Something is not working in FPS Booster for Marvel Rivals
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/AtomWorker30/marvel-rivals-fps-booster/issues) first.
+        Tip: *Settings → About → Copy diagnostics* fills most fields below.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Click Optimize  2. Start the game  3. Shadows are back on High"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Screen
+      options: [Optimize, Upscaling, Stutter / shader cache, CPU, Benchmark, Restore / backup, Installer / updates, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: hw
+    attributes:
+      label: GPU / CPU / resolution / refresh rate
+      placeholder: "RTX 4060 Ti · i5-13400F · 2560×1440 · 165 Hz"
+  - type: input
+    id: game
+    attributes:
+      label: Game patch / launcher
+      placeholder: "Patch from Nov 21 · Steam"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / diagnostics
+      render: shell
