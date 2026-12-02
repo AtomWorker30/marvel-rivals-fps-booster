@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a setting, screen or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "My FPS drops when … / I have to change … by hand after every patch"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: For a new setting, say where it lives (GameUserSettings.ini key, launch option or Windows option) and how you measured its effect.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The change does not need to touch the game process or any game file other than the settings file
+          required: true

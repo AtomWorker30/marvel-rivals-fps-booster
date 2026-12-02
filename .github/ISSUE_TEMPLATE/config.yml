@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+    about: Fastest way to get help with settings and benchmarks.
+  - name: Ideas and votes
+    url: https://github.com/AtomWorker30/marvel-rivals-fps-booster/discussions/categories/ideas
+    about: Suggest and upvote ideas.
+  - name: Security vulnerability
+    url: https://github.com/AtomWorker30/marvel-rivals-fps-booster/security/advisories/new
+    about: Please report security issues privately.
