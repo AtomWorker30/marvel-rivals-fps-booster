@@ -315,7 +315,6 @@ Ideas y votos: [Discussions](https://github.com/AtomWorker30/marvel-rivals-fps-b
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-28242e?style=flat-square&labelColor=16141a" alt="PresentMon">
 </p>
 
-El código fuente del diseño de la interfaz está en [`design/`](design/DESIGN.md). Todas las capturas de pantalla y los GIF de este README se generan a partir de él.
 
 ## Cómo contribuir
 

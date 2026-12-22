@@ -328,7 +328,6 @@ NVIDIA RTX 用户通常用 DLSS Quality 画质最好。FSR 和 XeSS 在任何显
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-28242e?style=flat-square&labelColor=16141a" alt="PresentMon 帧时间">
 </p>
 
-界面设计源文件位于 [`design/`](design/DESIGN.md)。本 README 中的每张截图和 GIF 都由它渲染生成。
 
 <a id="contributing"></a>
 ## 参与贡献

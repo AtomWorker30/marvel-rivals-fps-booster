@@ -328,7 +328,6 @@ Ideas और votes: [Discussions](https://github.com/AtomWorker30/marvel-rivals-
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-28242e?style=flat-square&labelColor=16141a" alt="PresentMon">
 </p>
 
-UI design का source [`design/`](design/DESIGN.md) में है। इस README का हर screenshot और GIF उसी से render किया गया है।
 
 <a id="contributing"></a>
 ## योगदान करें

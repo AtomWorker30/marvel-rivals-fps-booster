@@ -331,7 +331,6 @@ Marvel Rivals ثقيلة في المعارك الجماعية: قدرات ستة
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-28242e?style=flat-square&labelColor=16141a" alt="PresentMon">
 </p>
 
-يوجد مصدر تصميم الواجهة في [`design/`](design/DESIGN.md). وكل لقطة شاشة وصورة GIF في هذا الملف مُولَّدة منه.
 
 <a id="contributing"></a>
 ## المساهمة

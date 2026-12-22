@@ -328,7 +328,6 @@ FPS ลื่นดีในห้องเกิด แต่ร่วงทั
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-28242e?style=flat-square&labelColor=16141a" alt="PresentMon">
 </p>
 
-ไฟล์ต้นฉบับงานออกแบบ UI อยู่ใน [`design/`](design/DESIGN.md) ภาพหน้าจอและ GIF ทุกชิ้นใน README นี้เรนเดอร์มาจากไฟล์ชุดนั้น
 
 <a id="contributing"></a>
 ## ร่วมพัฒนา

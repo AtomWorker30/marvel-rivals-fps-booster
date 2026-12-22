@@ -315,7 +315,6 @@ Ideas and votes: [Discussions](https://github.com/AtomWorker30/marvel-rivals-fps
 <img src="https://img.shields.io/badge/PresentMon-frame%20times-28242e?style=flat-square&labelColor=16141a" alt="PresentMon">
 </p>
 
-The UI design source lives in [`design/`](design/DESIGN.md). Every screenshot and GIF in this README is rendered from it.
 
 ## Contributing
 
