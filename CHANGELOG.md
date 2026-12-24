@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Profiles: competitive, balanced, quality
 - Shareable benchmark result card
 
+## 1.0.4 — 24 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Best settings per GPU class
+- Team-fight stutter fix
+
 ## [1.0.3] — 2026-11-26
 
 First public release.
