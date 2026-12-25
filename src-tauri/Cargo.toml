@@ -1,6 +1,6 @@
 [package]
 name = "marvel_rivals_fps_booster"
-version = "1.0.4"
+version = "1.0.5"
 description = "Marvel Rivals FPS Booster"
 authors = ["AtomWorker30"]
 license = "MIT"
